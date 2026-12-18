@@ -25,7 +25,6 @@ data/
 uv.lock
 
 # Loom
-.loom/
 
 # IDE
 .vscode/
